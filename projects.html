@@ -7,19 +7,21 @@
   <title>Projects — Ethan De Souza</title>
 
   <link rel="stylesheet" href="style.css" />
-
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+    rel="stylesheet"
+  />
 </head>
 
 <body>
   <header class="navbar">
     <div class="nav-inner">
-      <a class="logo" href="/">Ethan.</a>
+      <a class="logo" href="index.html">Ethan.</a>
 
       <nav class="nav-links">
-        <a href="/">Home</a>
+        <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="experience.html">Experiences</a>
+        <a href="Experience.html">Experiences</a>
         <a href="projects.html" class="active">Projects</a>
         <a href="contact.html">Contact</a>
       </nav>
@@ -33,6 +35,7 @@
         <div class="section-head">
           <div>
             <h1 data-aos="fade-right">Projects</h1>
+
             <p class="muted" data-aos="fade-left">
               Project hub: explore interactive demos, research reports, and source code.
             </p>
@@ -44,16 +47,26 @@
 
           <div class="grid project-grid">
 
+            <!-- RePlate -->
             <article class="card project-card" data-aos="fade-up">
-              <div class="card-media no-image">
-                <div class="placeholder">RePlate — Echo Pantry</div>
+              <div class="card-media">
+                <img
+                  src="projects/echo-pantry/public/icon-512.png"
+                  alt="RePlate — Echo Pantry"
+                />
+
+                <div class="placeholder">
+                  RePlate — Echo Pantry
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>RePlate — Echo Pantry</h3>
 
                 <p>
-                  A community food-sharing platform for exchanging groceries, requesting food, arranging public pickups, and confirming completed handoffs.
+                  A community food-sharing platform for exchanging groceries,
+                  requesting food, arranging public pickups, and confirming
+                  completed handoffs.
                 </p>
 
                 <div class="project-stack">
@@ -61,7 +74,10 @@
                 </div>
 
                 <div class="project-buttons">
-                  <a class="btn btn-card btn-primary" href="projects/echo-pantry/">
+                  <a
+                    class="btn btn-card btn-primary"
+                    href="projects/echo-pantry/"
+                  >
                     Open RePlate
                   </a>
 
@@ -77,21 +93,25 @@
               </div>
             </article>
 
+            <!-- Olympics -->
             <article class="card project-card" data-aos="fade-up">
               <div class="card-media">
                 <img
-                  src="images/project-olympics.png"
+                  src="images/home/Project.jpg"
                   alt="Olympics Dataset Explorer"
-                  onerror="this.style.display='none'; this.closest('.card-media').classList.add('no-image');"
                 />
-                <div class="placeholder">Olympics Dataset Explorer</div>
+
+                <div class="placeholder">
+                  Olympics Dataset Explorer
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>Olympics Dataset Explorer</h3>
 
                 <p>
-                  Interactive explorer for Olympic athlete, sport, and medal data with filters and analytics.
+                  Interactive explorer for Olympic athlete, sport, and medal
+                  data with filters and analytics.
                 </p>
 
                 <div class="project-stack">
@@ -108,7 +128,10 @@
                     View Notion Report
                   </a>
 
-                  <a class="btn btn-card btn-primary" href="olympics.html">
+                  <a
+                    class="btn btn-card btn-primary"
+                    href="projects/olympics.html"
+                  >
                     Try Live Demo
                   </a>
 
@@ -124,21 +147,24 @@
               </div>
             </article>
 
-            <article class="card project-card" data-aos="fade-up" data-aos-delay="100">
-              <div class="card-media">
-                <img
-                  src="images/project-food-app.png"
-                  alt="Food Nutrition App"
-                  onerror="this.style.display='none'; this.closest('.card-media').classList.add('no-image');"
-                />
-                <div class="placeholder">Food Nutrition App</div>
+            <!-- Food Nutrition -->
+            <article
+              class="card project-card"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="card-media no-image">
+                <div class="placeholder">
+                  Food Nutrition App
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>Food Nutrition App</h3>
 
                 <p>
-                  Nutrition lookup and calorie tracking app built with a React frontend and Flask API backend.
+                  Nutrition lookup and calorie tracking app built with a React
+                  frontend and Flask API backend.
                 </p>
 
                 <div class="project-stack">
@@ -155,7 +181,10 @@
                     View Notion Report
                   </a>
 
-                  <a class="btn btn-card btn-primary" href="food-app.html">
+                  <a
+                    class="btn btn-card btn-primary"
+                    href="food-app.html"
+                  >
                     View Demo Page
                   </a>
 
@@ -174,26 +203,30 @@
           </div>
         </div>
 
-        <div class="project-section" data-aos="fade-up" data-aos-delay="100">
-          <h2>Research & Analysis Projects</h2>
+        <!-- Research Projects -->
+        <div
+          class="project-section"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <h2>Research &amp; Analysis Projects</h2>
 
           <div class="grid project-grid">
 
+            <!-- Mental Health -->
             <article class="card project-card" data-aos="fade-up">
-              <div class="card-media">
-                <img
-                  src="images/project-mental-health.png"
-                  alt="Mental Health Prediction"
-                  onerror="this.style.display='none'; this.closest('.card-media').classList.add('no-image');"
-                />
-                <div class="placeholder">Mental Health Prediction</div>
+              <div class="card-media no-image">
+                <div class="placeholder">
+                  Mental Health Prediction
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>Mental Health Prediction</h3>
 
                 <p>
-                  Machine learning analysis for predicting mental health outcomes using behavioral datasets.
+                  Machine learning analysis for predicting mental health
+                  outcomes using behavioral datasets.
                 </p>
 
                 <div class="project-stack">
@@ -222,21 +255,24 @@
               </div>
             </article>
 
-            <article class="card project-card" data-aos="fade-up" data-aos-delay="100">
-              <div class="card-media">
-                <img
-                  src="images/project-star-wars.png"
-                  alt="Star Wars Analysis"
-                  onerror="this.style.display='none'; this.closest('.card-media').classList.add('no-image');"
-                />
-                <div class="placeholder">Star Wars Analysis</div>
+            <!-- Star Wars -->
+            <article
+              class="card project-card"
+              data-aos="fade-up"
+              data-aos-delay="100"
+            >
+              <div class="card-media no-image">
+                <div class="placeholder">
+                  Star Wars Analysis
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>Star Wars Analysis</h3>
 
                 <p>
-                  Exploratory visualizations and story pattern analysis derived from Star Wars dataset research.
+                  Exploratory visualizations and story pattern analysis
+                  derived from Star Wars dataset research.
                 </p>
 
                 <div class="project-stack">
@@ -265,21 +301,24 @@
               </div>
             </article>
 
-            <article class="card project-card" data-aos="fade-up" data-aos-delay="200">
-              <div class="card-media">
-                <img
-                  src="images/project-bioinformatics.png"
-                  alt="Bioinformatics Final Project"
-                  onerror="this.style.display='none'; this.closest('.card-media').classList.add('no-image');"
-                />
-                <div class="placeholder">Bioinformatics Final Project</div>
+            <!-- Bioinformatics -->
+            <article
+              class="card project-card"
+              data-aos="fade-up"
+              data-aos-delay="200"
+            >
+              <div class="card-media no-image">
+                <div class="placeholder">
+                  Bioinformatics Final Project
+                </div>
               </div>
 
               <div class="card-meta">
                 <h3>Bioinformatics Final Project</h3>
 
                 <p>
-                  Course capstone project covering biological sequence analysis, modeling, and computational research.
+                  Course capstone project covering biological sequence
+                  analysis, modeling, and computational research.
                 </p>
 
                 <div class="project-stack">
@@ -317,10 +356,16 @@
 
   <footer class="footer">
     <div class="container foot-inner">
-      <span>&copy; <span id="year"></span> Ethan De Souza</span>
+      <span>
+        &copy; <span id="year"></span> Ethan De Souza
+      </span>
 
       <div class="socials">
-        <a href="https://github.com/Ethan004-Code" target="_blank" rel="noopener noreferrer">
+        <a
+          href="https://github.com/Ethan004-Code"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           GH
         </a>
       </div>
@@ -338,9 +383,10 @@
       });
     }
 
-    const yearEl = document.getElementById("year");
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+      yearElement.textContent = new Date().getFullYear();
     }
   </script>
 </body>
