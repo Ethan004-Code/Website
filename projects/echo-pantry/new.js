@@ -2,7 +2,7 @@
    Uses the same Flask API, fields and rules as app.js. Only the screens are new. */
 import { foldName, parseQty, qtyError, pickupLimits, printedLimits, windowErrors, printedCheck, ITEM_PLACEHOLDER, CANON_UNIT, QTY_MIN, QTY_MAX, SPOT_MAX, SPOT_PLACEHOLDER, SPOT_NOTE, spotError } from "./limits.js";
 import { parseAllergens, allergenValue, toggleAllergen, allergenError, allergenPayload, allergenMarkup } from "./allergens.js";
-import "./allergens.css";
+
 const API = "/api";
 const DATE_TYPES = { best_by: "Best by", use_by: "Use by", sell_by: "Sell by", expiration: "Expiration" };
 const TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";

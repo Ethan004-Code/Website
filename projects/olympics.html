@@ -6,21 +6,24 @@
 
   <title>Olympics Dataset Explorer — Ethan De Souza</title>
 
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=4" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+  />
 </head>
 
 <body>
   <header class="navbar">
     <div class="nav-inner">
-      <a class="logo" href="/">Ethan.</a>
+      <a class="logo" href="../index.html">Ethan.</a>
 
       <nav class="nav-links">
-        <a href="/">Home</a>
-        <a href="about.html">About</a>
-        <a href="experience.html">Experiences</a>
-        <a href="projects.html">Projects</a>
-        <a href="contact.html">Contact</a>
+        <a href="../index.html">Home</a>
+        <a href="../about.html">About</a>
+        <a href="../Experience.html">Experiences</a>
+        <a href="../projects.html">Projects</a>
+        <a href="../contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -29,22 +32,28 @@
     <section class="section demo-page">
       <div class="container demo-card" data-aos="fade-up">
 
-        <a class="back-button" href="projects.html">
+        <a class="back-button" href="../projects.html">
           ← Back to Projects
         </a>
 
         <h1>Olympics Dataset Explorer</h1>
 
         <p class="muted">
-          Explore the full Olympic medals dataset from 1976 to 2008. Filter by country, sport, year, medal, or athlete name.
+          Explore the full Olympic medals dataset from 1976 to 2008.
+          Filter by country, sport, year, medal, or athlete name.
         </p>
 
         <div id="demo-warning" class="demo-warning"></div>
+
         <div id="demo-status" class="demo-status">
           Loading full Olympics dataset from GitHub...
         </div>
 
-        <div class="olympics-filters" data-aos="fade-up" data-aos-delay="100">
+        <div
+          class="olympics-filters"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
           <div class="filter-control">
             <label for="country-filter">Country</label>
             <select id="country-filter">
@@ -74,12 +83,23 @@
           </div>
         </div>
 
-        <div class="filter-control" style="margin-bottom: 24px;">
-          <label for="search-input">Search athlete name</label>
-          <input id="search-input" type="search" placeholder="Search athlete name..." />
+        <div class="filter-control search-control">
+          <label for="search-input">
+            Search athlete name
+          </label>
+
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search athlete name..."
+          />
         </div>
 
-        <div class="stats-grid" data-aos="fade-up" data-aos-delay="150">
+        <div
+          class="stats-grid"
+          data-aos="fade-up"
+          data-aos-delay="150"
+        >
           <div class="stat-card">
             <span>Total results</span>
             <strong id="summary-total">0</strong>
@@ -101,7 +121,11 @@
           </div>
         </div>
 
-        <div class="table-wrap" data-aos="fade-up" data-aos-delay="200">
+        <div
+          class="table-wrap"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
           <table>
             <thead>
               <tr>
